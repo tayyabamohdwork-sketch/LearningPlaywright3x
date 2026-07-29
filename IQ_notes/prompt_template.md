@@ -25,3 +25,12 @@ in the table view and also save this as the source_code_bytecode_binary_IQ.md
 ---
 
 **What you'll get:** A markdown file with a `## Comparison Table` (Aspect | A | B | C format) and a flow diagram section, saved to `IQ_notes/<FILE_NAME>_IQ.md`.
+
+> Explain [YOUR_CONCEPT] in a table view with clear comparison columns.
+Use a simple code/file example to walk through each layer.
+Save it as a `.md` file inside the `IQ_Notes` folder.
+Follow the same visual style as `Source_Code_ByteCODE_Binary_IQ.md`:
+- breakdown table
+- example walkthrough
+- pipeline diagram
+- TL;DR
